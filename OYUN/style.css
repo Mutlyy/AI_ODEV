@@ -1,0 +1,31 @@
+body {
+    background: #1a1a1a;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.title {
+    margin-top: 20px;
+    font-size: 32px;
+    color: #f1c40f;
+    text-shadow: 2px 2px 5px black;
+}
+
+canvas {
+    background: #2f2f2f;
+    border: 4px solid white;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.info {
+    margin-top: 15px;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* Yol efekti */
+canvas {
+    background: linear-gradient(#4b4b4b, #3d3d3d);
+}
